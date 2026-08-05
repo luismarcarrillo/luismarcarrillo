@@ -1,114 +1,158 @@
-<!-- ====== HEADER / BANNER ====== -->
+<!-- ====== HEADER ====== -->
 <div align="center">
 
-# **Luismar Álvarez  Carrillo**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=4A148C&center=true&vCenter=true&width=600&lines=Luismar+%C3%81lvarez+Carrillo;Estudiante+de+Matem%C3%A1ticas;Investigaci%C3%B3n+%2B+Computaci%C3%B3n+Cient%C3%ADfica" alt="Typing SVG" />
 
-**Mathematics · Computer Science · Research**
+<br>
 
-[![Pure Mathematics](https://img.shields.io/badge/Pure%20Mathematics-4a148c?style=flat&logo=latex&logoColor=white)](#)
-[![Applied Mathematics](https://img.shields.io/badge/Applied%20Mathematics-0d47a1?style=flat&logo=wolfram&logoColor=white)](#)
-[![Computer Science](https://img.shields.io/badge/Computer%20Science-263238?style=flat&logo=python&logoColor=white)](#)
-[![Research](https://img.shields.io/badge/Research-2c3e50?style=flat&logo=readthedocs&logoColor=white)](#)
+[![Pure Mathematics](https://img.shields.io/badge/Pure%20Mathematics-4A148C?style=for-the-badge&logo=latex&logoColor=white)](#)
+[![Applied Mathematics](https://img.shields.io/badge/Applied%20Mathematics-0D47A1?style=for-the-badge&logo=wolfram&logoColor=white)](#)
+[![Research](https://img.shields.io/badge/Research-2C3E50?style=for-the-badge&logo=readthedocs&logoColor=white)](#)
+
 </div>
 
----
+<br>
 
+<!-- ====== SOBRE MÍ ====== -->
 ## 🌍 Sobre mí
 
-Soy Luismar Álvarez Carrillo , estudiante de Matemática en la Universidad Nacional de Colombia (UNAL).
+Estudiante de Matemática en la **Universidad Nacional de Colombia (UNAL)**.
 
-Mi formación se centra en el rigor teórico y la estructura formal de la matemática, pero me interesa especialmente su proyección hacia problemas complejos del mundo real a través de la modelación, la computación y la investigación interdisciplinaria. Me gusta habitar entre lo así llamado puro y aplicado, aunque para mí la matemática es solo una; me gusta esa interseccionalidad de perspectivas.
+Mi formación se centra en el rigor teórico y la estructura formal de la matemática, con especial interés en su proyección hacia problemas complejos del mundo real a través de la modelación, la computación y la investigación interdisciplinaria. Habito entre lo llamado *puro* y *aplicado* — para mí la matemática es solo una, y valoro esa interseccionalidad de perspectivas.
 
-Me motiva entender los fundamentos, las estructuras, los límites de la matemática, las demostraciones y luego utilizarlos como base para construir modelos, algoritmos y herramientas que aporten al conocimiento científico y al desarrollo social.
+Me motiva entender los fundamentos, las estructuras, los límites de la matemática y sus demostraciones, para luego usarlos como base en la construcción de modelos, algoritmos y herramientas que aporten al conocimiento científico y al desarrollo social.
 
-Para mí es tan importante el para qué se investiga como el cómo se hace ciencia y para quién se hace ciencia. También hay que tener un profundo sentido y marco ético y moral sobre el proceso y la finalidad del quehacer científico. Siempre, para entendernos y ubicarnos mejor en el mundo, entendiendo la naturaleza del mismo y del universo, y así también mejorar nuestro mundo y construir comunidad y sociedad.
+> Tan importante es el *para qué* se investiga como el *cómo* y el *para quién* se hace ciencia — con un marco ético claro sobre el proceso y la finalidad del quehacer científico, orientado a comprender mejor el universo y a construir comunidad.
 
----
+<br>
 
-## 🔬 Intereses Académicos
+<!-- ====== CURRENTLY ====== -->
+## 🧠 Currently reading / working on
 
-### 📐 Matemática 
-Entender los fundamentos matemáticos con rigor y sin una visión utilitaria, que me permitan abordar y pensar el mundo de una manera diferente, con el *¿Por qué?* primero y luego el *¿Para qué?*.
+| Tipo | Título / Tema | Estado |
+|---|---|---|
+| 📖 Libro | *Título del libro o paper* — Autor(es) | En curso |
+| 🧩 Proyecto | Talleres de Fundamentos de las Matemáticas (2026-1) | En curso |
+| 🎯 Próximo objetivo | Describe tu próxima meta de estudio | — |
 
-### 🤖 Inteligencia Artificial y Machine Learning
-Desde sus fundamentos matemáticos: optimización, teoría de la generalización y análisis del error. Me interesa la IA simbólica, la neurosimbolización y el aprendizaje automático aplicado a ciencia.
+<br>
 
-### 💻 Programación científica y computación numérica
-Python, R, métodos numéricos, simulación y diseño de experimentos computacionales. Busco escribir código limpio, eficiente y reproducible.
+<!-- ====== INTERESES ====== -->
+## 🔬 Intereses académicos
 
-### 📚 Investigación matemática básica
-Interés en el desarrollo teórico y su impacto estructural en el conocimiento científico. Me atraen áreas como lógica, álgebra abstracta, teoría de números y fundamentos.
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### 🌐 Otras áreas de curiosidad
-<!-- Describe otros intereses: filosofía de la ciencia, divulgación, ciencia de datos para bien social, etc. -->
-[Ejemplo: Filosofía de las matemáticas, divulgación científica, aplicaciones en ciencias ambientales.]
+### 📐 Matemática
+Fundamentos con rigor, sin visión utilitaria — el *¿Por qué?* antes que el *¿Para qué?*
 
----
+</td>
+<td width="33%" valign="top">
 
-## 🎓 Formación Académica
+### 💻 Computación científica
+Python, R, métodos numéricos, simulación y diseño de experimentos computacionales. Código limpio, eficiente y reproducible.
 
-- **Pregrado en Matemáticas** – Universidad Nacional de Colombia (UNAL)  
-  *Semestre actual: [Número de semestre] – Énfasis en [si aplica]*  
-  <!-- Agrega fechas relevantes, promedio, distinciones -->
-- **Opción de doble titulación en Ciencias de la Computación** – UNAL  
-  *[Agrega detalles si ya está en curso]*
+</td>
+<td width="33%" valign="top">
 
----
+### 📚 Investigación básica
+Lógica, álgebra abstracta, teoría de números y fundamentos — desarrollo teórico y su impacto estructural.
 
-## 🔭 Proyectos y Trabajos Relevantes
+</td>
+</tr>
+</table>
+
+<br>
+
+<!-- ====== FORMACIÓN ====== -->
+## 🎓 Formación académica
+
+| Programa | Institución | Estado |
+|---|---|---|
+| Pregrado en Matemáticas | Universidad Nacional de Colombia (UNAL) | Semestre 2 en curso |
+
+<br>
+
+<!-- ====== PROYECTOS ====== -->
+## 🔭 Proyectos y trabajos relevantes
 
 ### 📁 Repositorios destacados
 
-<!-- Lista de tus repositorios con enlaces y breve descripción. Ejemplo: -->
+<a href="https://github.com/luismarcarrillo/fundamentos-matematicas-2026-1">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=luismarcarrillo&repo=fundamentos-matematicas-2026-1&theme=default&hide_border=true" />
+</a>
 
-- **[fundamentos-matematicas-2026-1](https://github.com/tu-usuario/fundamentos-matematicas-2026-1)**  
-  *Notebooks Quarto de los talleres del curso Fundamentos de las Matemáticas (2026‑1).*  
-  [![Quarto](https://img.shields.io/badge/Quarto-3776AB?style=flat&logo=r&logoColor=white)](#)
-
-- **[proyecto-cientifico-ejemplo](URL)**  
-  *Breve descripción de un proyecto de modelado, simulación o análisis de datos.*  
-
-- **[tesis-o-semillero](URL)**  
-  *Trabajo de grado o participación en semillero de investigación.*
-
-<!-- Agrega aquí otros repositorios conforme avances. Mantenlo actualizado. -->
+**fundamentos-matematicas-2026-1** — Notebooks Quarto de los talleres del curso *Fundamentos de las Matemáticas* (2026-1).
+[![Quarto](https://img.shields.io/badge/Quarto-3776AB?style=flat-square&logo=r&logoColor=white)](#)
 
 ### 📝 Notas y escritos
 
+*(Próximamente)*
 
-## ⚙️ Herramientas y Tecnologías
+<br>
 
-**Lenguajes de programación científica**  
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)](#)
-
-**Matemática y documentación**  
-[![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)](#)
-[![Quarto](https://img.shields.io/badge/Quarto-3776AB?style=flat&logo=r&logoColor=white)](https://quarto.org/)
-[![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)](#)
-
-**Machine Learning / Data Science**  
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)](#)
-[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)](#)
-
-**Control de versiones y entorno**  
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)](#)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](#)
-[![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)](#)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](#)
-
-<!-- Puedes agregar más badges según lo que uses: Docker, SageMath, etc. -->
-
----
-
-## 📫 Contacto
-- **LinkedIn:** [luismar-carrillo-ds](https://www.linkedin.com/in/luismar-carrillo-ds/)
-- **Medium:** [@luismath.pi](https://medium.com/@luismath.pi)
-- **Curriculum Vitae (PDF):** [Descargar CV]([URL_CV])
+<!-- ====== ESTADÍSTICAS ====== -->
+## 📊 Estadísticas de GitHub
 
 <div align="center">
 
-> *“La belleza de las matemáticas solo se revela a los seguidores más pacientes.”*  
-> — **Maryam Mirzakhani**  
+<img src="https://github-readme-stats.vercel.app/api?username=luismarcarrillo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=luismarcarrillo&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luismarcarrillo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+</div>
+
+<br>
+
+<!-- ====== HERRAMIENTAS ====== -->
+## ⚙️ Herramientas y tecnologías
+
+**Lenguajes de programación científica**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+
+**Matemática y documentación**
+
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![Quarto](https://img.shields.io/badge/Quarto-3776AB?style=flat-square&logo=r&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+
+**Machine Learning / Data Science**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Control de versiones y entorno**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+<br>
+
+<!-- ====== CONTACTO ====== -->
+## 📫 Contacto
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luismar-carrillo-ds/)
+[![Website](https://img.shields.io/badge/Website-2C3E50?style=for-the-badge&logo=googlechrome&logoColor=white)]([URL_WEBSITE])
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@luismath.pi)
+[![CV](https://img.shields.io/badge/Curriculum%20Vitae-2C3E50?style=for-the-badge&logo=readdotcv&logoColor=white)]([URL_CV])
+
+<br>
+
+---
+
+<div align="center">
+
+*"La belleza de las matemáticas solo se revela a los seguidores más pacientes."*
+**— Maryam Mirzakhani**
 
 </div>
