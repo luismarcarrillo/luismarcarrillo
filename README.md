@@ -77,38 +77,12 @@ Lógica, álgebra abstracta, teoría de números y fundamentos — desarrollo te
 <!-- ====== PROYECTOS ====== -->
 ## 🔭 Proyectos y trabajos relevantes
 
-### 📁 Repositorios destacados
+### 📁 Lectura Dirigida: B-splines
 
-<a href="https://github.com/luismarcarrillo/fundamentos-matematicas-2026-1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=luismarcarrillo&repo=fundamentos-matematicas-2026-1&theme=default&hide_border=true" />
-</a>
+* [Introducción a B splines](https://luismath.me/Pares-Ordenados-proyecto-Corte-2026-/index.html)
+   En el marco del programa de lectura dirigida pares ordenados en su version de 2026 se desarrollo el plan de leer sobre b splines una alternativa a la construcción o el enfoque de la      regresión lineal convencional. 
 
-**fundamentos-matematicas-2026-1** — Notebooks Quarto de los talleres del curso *Fundamentos de las Matemáticas* (2026-1).
-[![Quarto](https://img.shields.io/badge/Quarto-3776AB?style=flat-square&logo=r&logoColor=white)](#)
 
-### 📝 Notas y escritos
-
-*(Próximamente)*
-
-<br>
-
-<!-- ====== ESTADÍSTICAS ====== -->
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=luismarcarrillo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=luismarcarrillo&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luismarcarrillo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-</div>
-
-<br>
 
 <!-- ====== HERRAMIENTAS ====== -->
 ## ⚙️ Herramientas y tecnologías
@@ -142,7 +116,7 @@ Lógica, álgebra abstracta, teoría de números y fundamentos — desarrollo te
 ## 📫 Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luismar-carrillo-ds/)
-[![Website](https://img.shields.io/badge/Website-2C3E50?style=for-the-badge&logo=googlechrome&logoColor=white)]([URL_WEBSITE])
+[![Website](https://img.shields.io/badge/Website-2C3E50?style=for-the-badge&logo=googlechrome&logoColor=white)](https://luismath.me)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@luismath.pi)
 [![CV](https://img.shields.io/badge/Curriculum%20Vitae-2C3E50?style=for-the-badge&logo=readdotcv&logoColor=white)]([URL_CV])
 
