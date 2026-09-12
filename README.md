@@ -1,7 +1,6 @@
 <!-- ====== HEADER ====== -->
-<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=4A148C&center=true&vCenter=true&width=600&lines=Luismar+%C3%81lvarez+Carrillo;Estudiante+de+Matem%C3%A1ticas;Investigaci%C3%B3n+%2B+Computaci%C3%B3n+Cient%C3%ADfica" alt="Typing SVG" />
+<div align="center"> <img src="https://readme-typing-svg.demolab.com?font=EB+Garamond&size=28&duration=3000&pause=1000&color=89CFF0&center=true&vCenter=true&width=650&lines=Luismar+%C3%81lvarez+Carrillo;Estudiante+de+Matem%C3%A1ticas+%E2%80%94+UNAL;Investigaci%C3%B3n+%2B+Computaci%C3%B3n+Cient%C3%ADfica" alt="Typing SVG" />
 
 <br>
 
@@ -80,9 +79,12 @@ Lógica, álgebra abstracta, teoría de números y fundamentos — desarrollo te
 ### 📁 Lectura Dirigida: B-splines
 
 * [Introducción a B splines](https://luismath.me/Pares-Ordenados-proyecto-Corte-2026-/index.html)
-   En el marco del programa de lectura dirigida pares ordenados en su version de 2026 se desarrollo el plan de leer sobre b splines una alternativa a la construcción o el enfoque de la      regresión lineal convencional. 
+   En el marco del programa de lectura dirigida pares ordenados en su version de 2026 se desarrollo el plan de leer sobre b splines una alternativa a la construcción o el enfoque de la              regresión lineal convencional. 
 
-
+### 🔬 Investigación 
+* Semillero PCM COMPUTATIONAL APPLICATIONS,
+  Actualmente hago parte del semillero donde estoy desarrollando habilidades técnicas y de investigación en general en las aplicaciones de la matemática y mas específicamente en el análisis de     imágenes satelitales y machine learning. 
+  
 
 <!-- ====== HERRAMIENTAS ====== -->
 ## ⚙️ Herramientas y tecnologías
@@ -117,8 +119,6 @@ Lógica, álgebra abstracta, teoría de números y fundamentos — desarrollo te
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luismar-carrillo-ds/)
 [![Website](https://img.shields.io/badge/Website-2C3E50?style=for-the-badge&logo=googlechrome&logoColor=white)](https://luismath.me)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@luismath.pi)
-[![CV](https://img.shields.io/badge/Curriculum%20Vitae-2C3E50?style=for-the-badge&logo=readdotcv&logoColor=white)]([URL_CV])
 
 <br>
 
