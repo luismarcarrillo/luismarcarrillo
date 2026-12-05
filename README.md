@@ -1,132 +1,57 @@
-<!-- ====== HEADER ====== -->
 
-<div align="center"> <img src="https://readme-typing-svg.demolab.com?font=EB+Garamond&size=28&duration=3000&pause=1000&color=89CFF0&center=true&vCenter=true&width=650&lines=Luismar+%C3%81lvarez+Carrillo;Estudiante+de+Matem%C3%A1ticas+%E2%80%94+UNAL;Investigaci%C3%B3n+%2B+Computaci%C3%B3n+Cient%C3%ADfica" alt="Typing SVG" />
+# Luismar Alvarez Carrillo
 
-<br>
+**Matemáticas — Universidad Nacional de Colombia (UNAL)**  
+[Sitio web](https://luismath.me) · [LinkedIn](https://www.linkedin.com/in/luismar-carrillo-ds/) · lucarrilloa@unal.edu.co
 
-[![Pure Mathematics](https://img.shields.io/badge/Pure%20Mathematics-4A148C?style=for-the-badge&logo=latex&logoColor=white)](#)
-[![Applied Mathematics](https://img.shields.io/badge/Applied%20Mathematics-0D47A1?style=for-the-badge&logo=wolfram&logoColor=white)](#)
-[![Research](https://img.shields.io/badge/Research-2C3E50?style=for-the-badge&logo=readthedocs&logoColor=white)](#)
+---
 
-</div>
+### Enfoque y filosofía de trabajo
 
-<br>
+[Párrafo de 3 a 4 líneas en primera persona. Describe qué problemas te interesan y cómo conectas la teoría con la computación. Evita adjetivos genéricos ("apasionado", "entusiasta"); usa verbos concretos: *estudio, formalizo, modelo, implemento*.]
 
-<!-- ====== SOBRE MÍ ====== -->
-## 🌍 Sobre mí
+> [Cita breve opcional que resuma tu postura ética o epistemológica sobre hacer ciencia, o déjala únicamente al cierre del documento para no recargar el inicio.]
 
-Estudiante de Matemática en la **Universidad Nacional de Colombia (UNAL)**.
+---
 
-Mi formación se centra en el rigor teórico y la estructura formal de la matemática, con especial interés en su proyección hacia problemas complejos del mundo real a través de la modelación, la computación y la investigación interdisciplinaria. Habito entre lo llamado *puro* y *aplicado* — para mí la matemática es solo una, y valoro esa interseccionalidad de perspectivas.
+### Áreas de interés
 
-Me motiva entender los fundamentos, las estructuras, los límites de la matemática y sus demostraciones, para luego usarlos como base en la construcción de modelos, algoritmos y herramientas que aporten al conocimiento científico y al desarrollo social.
+* **Fundamentos y estructuras matemáticas:** [Lista 3 o 4 temas específicos que estés profundizando más allá del currículo básico: ej. *álgebra abstracta, análisis real, geometría, teoría de la aproximación*.]
+* **Computación científica y modelación:** [Especifica en qué aplicas el cómputo: ej. *métodos numéricos, aproximación mediante splines, simulación, análisis de imágenes satelitales*.]
+* **Escritura expositiva y reproducibilidad:** [Menciona tu interés por documentar pruebas, algoritmos y experimentos de forma abierta y verificable.]
 
-> Tan importante es el *para qué* se investiga como el *cómo* y el *para quién* se hace ciencia — con un marco ético claro sobre el proceso y la finalidad del quehacer científico, orientado a comprender mejor el universo y a construir comunidad.
+---
 
-<br>
+### Investigación, lecturas dirigidas y proyectos
 
-<!-- ====== CURRENTLY ====== -->
-## 🧠 Currently reading / working on
+[Aquí van únicamente trabajos que tengan un **artefacto verificable** (un repositorio, un documento en Quarto/LaTeX, una web interactiva o un grupo de investigación activo). Ordena del más riguroso al más exploratorio.]
 
-| Tipo | Título / Tema | Estado |
-|---|---|---|
-| 📖 Libro | *Título del libro o paper* — Autor(es) | En curso |
-| 🧩 Proyecto | Talleres de Fundamentos de las Matemáticas (2026-1) | En curso |
-| 🎯 Próximo objetivo | Describe tu próxima meta de estudio | — |
+* **[Nombre del proyecto o lectura dirigida](https://enlace-al-proyecto-o-repo)** — *Rol o marco institucional (ej. Programa Pares Ordenados, 2026)*  
+  [Descripción de 2 líneas: qué problema matemático o computacional aborda, qué enfoque o método se utilizó y cuál fue el resultado obtenido.]
 
-<br>
+* **[Nombre del semillero o grupo de investigación](https://enlace-si-existe)** — *Investigador en formación*  
+  [Descripción de 2 líneas: línea específica en la que trabajas dentro del grupo, técnicas utilizadas (ej. aprendizaje automático aplicado a percepción remota) y objetivo actual.]
 
-<!-- ====== INTERESES ====== -->
-## 🔬 Intereses académicos
+* **[Título de notas expositivas o repositorio de algoritmos](https://enlace)** — *Proyecto independiente*  
+  [Descripción breve: por ejemplo, implementaciones desde cero en Python de métodos numéricos o notas de estudio compiladas en Quarto/LaTeX.]
 
-<table>
-<tr>
-<td width="33%" valign="top">
+---
 
-### 📐 Matemática
-Fundamentos con rigor, sin visión utilitaria — el *¿Por qué?* antes que el *¿Para qué?*
+### Notas y lecturas actuales
 
-</td>
-<td width="33%" valign="top">
+* **Estudiando:** *[Título del libro o artículo científico]* — Autor(es). [Opcional: 1 línea sobre qué estás extrayendo de esa lectura.]
+* **Construyendo:** [Proyecto técnico o documento matemático que estés redactando actualmente.]
 
-### 💻 Computación científica
-Python, R, métodos numéricos, simulación y diseño de experimentos computacionales. Código limpio, eficiente y reproducible.
+---
 
-</td>
-<td width="33%" valign="top">
+### Entorno técnico
 
-### 📚 Investigación básica
-Lógica, álgebra abstracta, teoría de números y fundamentos — desarrollo teórico y su impacto estructural.
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<!-- ====== FORMACIÓN ====== -->
-## 🎓 Formación académica
-
-| Programa | Institución | Estado |
-|---|---|---|
-| Pregrado en Matemáticas | Universidad Nacional de Colombia (UNAL) | Semestre 2 en curso |
-
-<br>
-
-<!-- ====== PROYECTOS ====== -->
-## 🔭 Proyectos y trabajos relevantes
-
-### 📁 Lectura Dirigida: B-splines
-
-* [Introducción a B splines](https://luismath.me/Pares-Ordenados-proyecto-Corte-2026-/index.html)
-   En el marco del programa de lectura dirigida pares ordenados en su version de 2026 se desarrollo el plan de leer sobre b splines una alternativa a la construcción o el enfoque de la              regresión lineal convencional. 
-
-### 🔬 Investigación 
-* Semillero PCM COMPUTATIONAL APPLICATIONS,
-  Actualmente hago parte del semillero donde estoy desarrollando habilidades técnicas y de investigación en general en las aplicaciones de la matemática y mas específicamente en el análisis de     imágenes satelitales y machine learning. 
-  
-
-<!-- ====== HERRAMIENTAS ====== -->
-## ⚙️ Herramientas y tecnologías
-
-**Lenguajes de programación científica**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-
-**Matemática y documentación**
-
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
-![Quarto](https://img.shields.io/badge/Quarto-3776AB?style=flat-square&logo=r&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-
-**Machine Learning / Data Science**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**Control de versiones y entorno**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-<br>
-
-<!-- ====== CONTACTO ====== -->
-## 📫 Contacto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luismar-carrillo-ds/)
-[![Website](https://img.shields.io/badge/Website-2C3E50?style=for-the-badge&logo=googlechrome&logoColor=white)](https://luismath.me)
-
-<br>
+* **Lenguajes y cómputo:** Python (`NumPy`, `SciPy`, `scikit-learn`), R, Bash.
+* **Escritura científica:** $\LaTeX$, Quarto, Markdown.
+* **Flujo de trabajo:** Git, entornos reproducibles, Linux.
 
 ---
 
 <div align="center">
-
-*"La belleza de las matemáticas solo se revela a los seguidores más pacientes."*
-**— Maryam Mirzakhani**
-
+  <sub><i>«La belleza de las matemáticas solo se revela a los seguidores más pacientes.»</i> — Maryam Mirzakhani</sub>
 </div>
